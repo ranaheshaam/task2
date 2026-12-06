@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الذكاء الاصطناعي التوليدي كعامل مساعد للمطورين</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      line-height: 1.9;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 20px 48px;
+      color: #1d2733;
+      background: #ffffff;
+    }
+    h1, h2, h3 { color: #1f3a5f; }
+    h2 { border-bottom: 2px solid #1f3a5f; padding-bottom: 6px; margin-top: 40px; }
+    img { max-width: 100%; height: auto; border: 1px solid #c9d4e0; }
+    figcaption { font-size: 0.9em; color: #556; text-align: center; }
+    table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+    th, td { border: 1px solid #9fb0c4; padding: 8px 12px; text-align: right; vertical-align: top; }
+    th { background: #e3ebf4; }
+    pre { direction: ltr; text-align: left; background: #f3f5f8; padding: 14px; overflow-x: auto; border-radius: 6px; }
+    a { color: #0b5cad; }
+    footer { margin-top: 40px; font-size: 0.9em; color: #556; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>الذكاء الاصطناعي التوليدي كعامل مساعد للمطورين</h1>
+    <p><strong>تقرير بحثي مصغر</strong> — المقرر: تطبيقات الإنترنت والمنصات الإلكترونية</p>
+    <p><strong>اسم الطالب:</strong> رنا هشام حسين حسين</p>
+    <p><strong>الرقم الجامعي:</strong> 2502681</p>
+    <p><strong>اسم الدكتور:</strong> مها زغلول</p>
+  </header>
+
+  <figure>
+    <img src="ai-web-dev.svg" alt="رسم توضيحي يظهر نافذة متصفح فيها كود HTML وJavaScript، وبجانبها رمز الذكاء الاصطناعي يشرح الكود" width="800" height="420">
+    <figcaption>الشكل 1: نموذج الذكاء الاصطناعي يشرح كود الويب للمطور</figcaption>
+  </figure>
+
+  <main>
+
+    <!-- ===== المقدمة ===== -->
+    <section id="intro">
+      <h2>أولاً: المقدمة</h2>
+      <p>
+        <strong>الذكاء الاصطناعي التوليدي (Generative AI)</strong> فرع من الذكاء الاصطناعي تُدرَّب فيه النماذج على
+        كميات ضخمة من البيانات، ثم تُستخدم لإنتاج محتوى جديد، مثل النصوص والصور والشيفرات البرمجية،
+        بدلاً من الاكتفاء بتصنيف البيانات أو التنبؤ بها. وتقوم <strong>النماذج اللغوية الكبيرة (Large Language Models)</strong>
+        مثل ChatGPT وGemini على بنية المحوِّلات (Transformers)، وهي بنية تتيح للنموذج
+        توقُّع الكلمة أو الرمز التالي بناءً على السياق السابق، ولذلك يستطيع التعامل مع اللغة الطبيعية ولغات
+        البرمجة على حد سواء.
+      </p>
+      <p>
+        في مجال تطوير الويب، أصبحت هذه النماذج أداة شائعة بين المطورين. فهي تقرأ الشيفرة وتشرحها،
+        وتقترح تعديلات عليها، وتساعد في تتبع الأخطاء. وتزداد فائدتها عند المبتدئين، لأنها تتيح لهم طرح سؤال
+        بلغتهم الخاصة والحصول على شرح فوري يناسب مستواهم، دون انتظار مدرِّس أو البحث بين صفحات
+        توثيق طويلة. ويهدف هذا التقرير إلى بيان كيف يمكن توظيف هذه النماذج في فهم أكواد الويب الأساسية
+        وشرحها، مع التنبيه على حدود هذا الاستخدام.
+      </p>
+    </section>
+
+    <!-- ===== عرض الموضوع ===== -->
+    <section id="topic">
+      <h2>ثانياً: عرض الموضوع</h2>
+
+      <h3>1. دور ChatGPT وGemini في تفسير لغات الويب الأساسية</h3>
+      <p>
+        تقوم صفحات الويب على ثلاث لغات أساسية، ويلخصها الجدول الآتي مع دور الذكاء الاصطناعي في كل منها:
+      </p>
+
+      <table>
+        <caption><strong>الجدول 1:</strong> لغات الويب الأساسية ودور النماذج التوليدية في تفسيرها</caption>
+        <tr>
+          <th>اللغة</th>
+          <th>وظيفتها</th>
+          <th>ماذا يمكن أن يشرح النموذج؟</th>
+        </tr>
+        <tr>
+          <td><strong>HTML</strong></td>
+          <td>تصف بنية الصفحة ومحتواها</td>
+          <td>معنى الوسم (Tag) والسمة (Attribute) ودور كل وسم</td>
+        </tr>
+        <tr>
+          <td><strong>CSS</strong></td>
+          <td>تتحكم في المظهر والتنسيق</td>
+          <td>المحدِّدات (Selectors) والخصائص وأثرها على العناصر</td>
+        </tr>
+        <tr>
+          <td><strong>JavaScript</strong></td>
+          <td>تضيف السلوك والتفاعل</td>
+          <td>الأحداث (Events) والدوال وكيفية الوصول إلى عناصر الصفحة</td>
+        </tr>
+      </table>
+
+      <p>
+        ويجد المبتدئ صعوبة في الربط بين هذه الطبقات الثلاث، وفي فهم سبب عمل الشيفرة بالشكل الذي تعمل به.
+        وهنا يمكن لنماذج مثل ChatGPT وGemini أن تؤدي عدة أدوار:
+      </p>
+      <ul>
+        <li><strong>تفسير الشيفرة سطراً بسطر:</strong> يلصق المتعلم المقطع البرمجي ويطلب شرحاً مبسطاً لكل سطر ولوظيفته.</li>
+        <li><strong>تعريف المصطلحات:</strong> مثل الوسم والسمة والمحدِّد والحدث، مع أمثلة قصيرة لكل منها.</li>
+        <li><strong>الربط بين اللغات الثلاث:</strong> كأن يوضح النموذج كيف يختار JavaScript عنصراً من HTML ثم يغيِّر مظهره المعرَّف في CSS.</li>
+        <li><strong>التكيّف مع مستوى السائل:</strong> يمكن طلب الشرح بأسلوب مبسط لمبتدئ تماماً، أو بتفصيل أعمق لمن لديه خلفية سابقة.</li>
+      </ul>
+      <p>
+        وقد أشارت دراسات في تعليم البرمجة إلى أن الشروح التي تولِّدها النماذج اللغوية للشيفرة كانت في الغالب
+        مفهومة ومفيدة للطلاب، وإن لم تخلُ من أخطاء أحياناً (MacNeil et al., 2023). كما أن الجودة تتفاوت
+        بحسب صياغة السؤال، فكلما كان الطلب أوضح وأكثر تحديداً جاءت الإجابة أدق.
+      </p>
+
+      <h3>2. مثال عملي: شرح كود بسيط خطوة بخطوة</h3>
+      <p>لنفترض أن مبتدئاً صادف المقطع التالي، وهو زر يعرض رسالة عند الضغط عليه:</p>
+
+<pre><code>&lt;button id="btn"&gt;Click me&lt;/button&gt;
+&lt;p id="msg"&gt;&lt;/p&gt;
+&lt;script&gt;
+  const btn = document.getElementById("btn");
+  btn.addEventListener("click", function () {
+    document.getElementById("msg").textContent = "Hello!";
+  });
+&lt;/script&gt;</code></pre>
+
+      <p>
+        يمكن للمتعلم أن يكتب للنموذج طلباً مثل: «اشرح لي هذا الكود سطراً بسطر كأنني مبتدئ لا أعرف لغة
+        JavaScript». وعندها يُتوقع أن يفكك النموذج الكود على النحو الآتي:
+      </p>
+      <ol>
+        <li>السطر الأول: الوسم <code>button</code> ينشئ زراً في الصفحة، والسمة <code>id</code> تمنحه اسماً فريداً هو <code>btn</code>، ما يسمح لـ JavaScript بالوصول إليه لاحقاً.</li>
+        <li>السطر الثاني: الوسم <code>p</code> ينشئ فقرة فارغة معرِّفها <code>msg</code>، وهي المكان الذي ستظهر فيه الرسالة.</li>
+        <li>الوسم <code>script</code>: يحدد بداية شيفرة JavaScript داخل الصفحة.</li>
+        <li>الدالة <code>getElementById</code>: تبحث في مستند الصفحة عن العنصر الذي معرِّفه <code>btn</code> وتعيده.</li>
+        <li>الدالة <code>addEventListener</code>: تُخبر المتصفح بأن ينتظر الحدث <code>click</code> (النقر على الزر)، وأن ينفذ الدالة المرفقة عند وقوعه.</li>
+        <li>الخاصية <code>textContent</code>: تضع النص <code>Hello!</code> داخل الفقرة التي معرِّفها <code>msg</code>، فتظهر الرسالة للمستخدم.</li>
+      </ol>
+      <p>
+        وبعد هذا الشرح يستطيع المتعلم متابعة الحوار بأسئلة إضافية، مثل السؤال عن الفرق بين
+        <code>textContent</code> و<code>innerHTML</code>، أو عمَّا يحدث إذا استُبدل الحدث <code>click</code> بالحدث
+        <code>dblclick</code>. وهذا التفاعل المتدرج هو ما يميز الاستعانة بالنموذج عن قراءة مرجع ثابت، إذ يتحول
+        التعلم إلى حوار يتكيف مع تساؤلات المتعلم.
+      </p>
+
+      <h3>3. فوائد الاستعانة بالذكاء الاصطناعي</h3>
+      <p>
+        <strong>تسريع التعلم.</strong> يوفر النموذج شرحاً فورياً دون الحاجة إلى البحث في عدة مصادر، ما يقلل الوقت الضائع
+        عند التعثر في نقطة بسيطة. وقد وجدت دراسة أُجريت على متعلمين مبتدئين أن استخدام مولِّدات الشيفرة
+        ارتبط بتحسن في إنجاز المهام البرمجية دون أثر سلبي ظاهر في الأداء اللاحق، مع ملاحظة أن النتائج
+        تتفاوت بين المتعلمين (Kazemitabaar et al., 2023).
+      </p>
+      <p>
+        <strong>تصحيح الأخطاء (Debugging).</strong> يستطيع المبتدئ لصق الشيفرة مع رسالة الخطأ وسؤال النموذج عن
+        سببها. فمثلاً قد يكتب وسم إغلاق ناقصاً في HTML، أو يخطئ في اسم المتغير في JavaScript، فيشير
+        النموذج إلى موضع الخطأ ويشرح سببه وكيفية إصلاحه، وهو ما يساعد على تعلُّم نمط الأخطاء الشائعة
+        وليس إصلاحها فقط.
+      </p>
+      <p>
+        <strong>شرح الأكواد المعقدة.</strong> عند مواجهة شيفرة طويلة كتبها شخص آخر، يمكن طلب تلخيص لوظيفتها العامة
+        أولاً، ثم تفصيل الأجزاء الغامضة منها، وهذا يسهِّل على المبتدئ قراءة مشاريع حقيقية والتعلم منها.
+      </p>
+      <p>
+        <strong>توفير أمثلة إضافية.</strong> يمكن طلب أمثلة متعددة للمفهوم نفسه بمستويات مختلفة، وهذا يعزز الفهم عن طريق
+        التكرار والتنويع.
+      </p>
+
+      <h3>4. المحاذير واشتراطات الاستخدام</h3>
+      <p>رغم هذه الفوائد، فإن الاستخدام الواعي يتطلب الانتباه إلى الأمور الآتية:</p>
+
+      <table>
+        <caption><strong>الجدول 2:</strong> محاذير استخدام الذكاء الاصطناعي في تعلم تطوير الويب وكيفية التعامل معها</caption>
+        <tr>
+          <th>المحذور</th>
+          <th>الخطر</th>
+          <th>التوصية</th>
+        </tr>
+        <tr>
+          <td><strong>عدم الاعتماد الكلي</strong></td>
+          <td>إجابات تبدو مقنعة لكنها خاطئة أو غير مكتملة، وقد تتضمن الشيفرة المولَّدة ثغرات أمنية (Pearce et al., 2022)</td>
+          <td>اعتبار النموذج أداة مساعدة لا مصدراً نهائياً</td>
+        </tr>
+        <tr>
+          <td><strong>التحقق من صحة الكود</strong></td>
+          <td>خصائص حديثة أو متغيرة قد يشرحها النموذج بشكل غير دقيق</td>
+          <td>تجربة الشيفرة في المتصفح ومقارنة الشرح بالتوثيق الرسمي مثل MDN Web Docs</td>
+        </tr>
+        <tr>
+          <td><strong>فهم الأساسيات أولاً</strong></td>
+          <td>نسخ الحلول دون فهمها، فيضعف تكوين مهارة حل المشكلات</td>
+          <td>محاولة الحل بنفسه أولاً ثم الاستعانة بالنموذج للمراجعة أو التوضيح</td>
+        </tr>
+        <tr>
+          <td><strong>صياغة الأسئلة بدقة</strong></td>
+          <td>إجابات عامة أو بعيدة عن المطلوب</td>
+          <td>تحديد اللغة والمستوى والنتيجة المطلوبة</td>
+        </tr>
+        <tr>
+          <td><strong>النزاهة الأكاديمية والخصوصية</strong></td>
+          <td>مخالفة سياسات المؤسسة أو تسريب بيانات حساسة</td>
+          <td>الالتزام بسياسات المؤسسة التعليمية وتجنب إدخال بيانات حساسة أو مفاتيح وصول خاصة</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- ===== الخاتمة ===== -->
+    <section id="conclusion">
+      <h2>ثالثاً: الخاتمة</h2>
+      <p>
+        تمثل نماذج الذكاء الاصطناعي التوليدي مثل ChatGPT وGemini وسيلة داعمة لمتعلمي تطوير الويب،
+        لما توفره من شرح تفاعلي للشيفرة وتصحيح للأخطاء وتبسيط للمفاهيم. غير أن قيمتها تعتمد على طريقة
+        استخدامها، فهي <strong>أداة مساعدة لا بديلاً عن التعلم المنهجي ولا عن المصادر الموثوقة</strong>.
+        والاستخدام الأمثل يجمع بين الاستفادة من سرعة النموذج، والتحقق المستمر من مخرجاته، وبناء فهم شخصي
+        راسخ للأساسيات.
+      </p>
+    </section>
+
+    <!-- ===== المراجع ===== -->
+    <section id="references">
+      <h2>رابعاً: المراجع</h2>
+      <ul dir="ltr" style="text-align: left;">
+        <li>Chen, M., Tworek, J., Jun, H., et al. (2021). Evaluating large language models trained on code. <a href="https://arxiv.org/abs/2107.03374" target="_blank" rel="noopener">arXiv:2107.03374</a>.</li>
+        <li>DEV Community. (n.d.). DEV Community: Web development articles and tutorials. <a href="https://dev.to" target="_blank" rel="noopener">https://dev.to</a></li>
+        <li>Flanagan, D. (2020). JavaScript: The definitive guide (7th ed.). O'Reilly Media. <a href="https://www.oreilly.com/library/view/javascript-the-definitive/9781491952016/" target="_blank" rel="noopener">O'Reilly</a></li>
+        <li>Gemini Team, Google. (2023). Gemini: A family of highly capable multimodal models. <a href="https://arxiv.org/abs/2312.11805" target="_blank" rel="noopener">arXiv:2312.11805</a>.</li>
+        <li>Haverbeke, M. (2018). Eloquent JavaScript (3rd ed.). No Starch Press. <a href="https://eloquentjavascript.net" target="_blank" rel="noopener">https://eloquentjavascript.net</a></li>
+        <li>Kazemitabaar, M., Chow, J., Ma, C. K. T., Ericson, B. J., Weintrop, D., &amp; Grossman, T. (2023). Studying the effect of AI code generators on supporting novice learners in introductory programming. Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems. ACM. <a href="https://doi.org/10.1145/3544548.3580919" target="_blank" rel="noopener">DOI</a></li>
+        <li>MacNeil, S., Tran, A., Mogil, D., Bernstein, S., Ross, E., &amp; Huang, Z. (2023). Experiences from using code explanations generated by large language models in a web software development e-book. Proceedings of the 54th ACM Technical Symposium on Computer Science Education (SIGCSE 2023). ACM. <a href="https://doi.org/10.1145/3545945.3569785" target="_blank" rel="noopener">DOI</a></li>
+        <li>Mozilla Developer Network. (n.d.). MDN Web Docs. <a href="https://developer.mozilla.org" target="_blank" rel="noopener">https://developer.mozilla.org</a></li>
+        <li>OpenAI. (2023). GPT-4 technical report. <a href="https://arxiv.org/abs/2303.08774" target="_blank" rel="noopener">arXiv:2303.08774</a>.</li>
+        <li>Pearce, H., Ahmad, B., Tan, B., Dolan-Gavitt, B., &amp; Karri, R. (2022). Asleep at the keyboard? Assessing the security of GitHub Copilot's code contributions. 2022 IEEE Symposium on Security and Privacy (SP). IEEE. <a href="https://arxiv.org/abs/2108.09293" target="_blank" rel="noopener">arXiv:2108.09293</a></li>
+        <li>Vaswani, A., Shazeer, N., Parmar, N., et al. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30. <a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noopener">arXiv:1706.03762</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>رنا هشام حسين حسين — 2502681 — Task 2: تحويل التقرير البحثي إلى صفحة ويب باستخدام HTML</p>
+  </footer>
+
+</body>
+</html>
